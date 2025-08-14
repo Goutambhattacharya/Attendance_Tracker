@@ -1,0 +1,79 @@
+/* Flash messages */
+.alert {
+  padding: 12px 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  background-color: #dc3545; /* default to danger red */
+  border: 1px solid white;
+  text-align: center;
+}
+
+
+.alert-success {
+  background-color: #28a745;
+  border-color: #218838;
+}
+
+.alert-danger {
+  background-color: #dc3545;
+  border-color: #c82333;
+}
+
+.alert-info {
+  background-color: #17a2b8;
+  border-color: #117a8b;
+}
+.container {
+  margin-top: 100px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 400px; /* align with login page */
+  margin-left: auto;
+  margin-right: auto;
+}
+label {
+  color: white;
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 100px auto;
+}
+
+.banner {
+  width: 100%;
+  max-height: 120px; /* Adjust as needed */
+  object-fit: cover;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .banner {
+    max-height: 80px;
+  }
+}
+
+.btn-primary {
+  background-color: black !important;
+  border-color: black !important;
+  color: white !important;
+}
+
+.btn-link {
+  color: white !important;
+  text-decoration: underline;
+}
+
+.container h2 {
+  color: white !important;
+}
